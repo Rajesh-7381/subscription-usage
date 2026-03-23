@@ -162,8 +162,15 @@ const getBillingSummary = async (req, res) => {
   }
 };
 
+const getdata = async(req,res) => {
+  return res.status(200).json({
+    success: true,
+    message: "data fetched successfully",
+  });
+}
 module.exports = {
   recordUsage,
   getCurrentUsage,
   getBillingSummary,
+  getdata
 };
